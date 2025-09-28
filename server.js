@@ -16,36 +16,36 @@ const projectData = require("./modules/projects");
 const app = express();
 const PORT = process.env.PORT || 8080;
 
-// Initialize project data first
+
 projectData.initialize().then(() => {
 
-  // Route 1: Home
+ 
   app.get("/", (req, res) => {
     res.send("Assignment 1: Navneet Singh - 111837241");
   });
 
-  // Route 2: Return all projects
+
   app.get("/solutions/projects", (req, res) => {
     projectData.getAllProjects()
       .then(data => res.json(data))
       .catch(err => res.send(err));
   });
 
-  // Route 3: Demo - project by ID
+
   app.get("/solutions/projects/id-demo", (req, res) => {
-    projectData.getProjectById(9) // example project ID
+    projectData.getProjectById(9)
       .then(data => res.json(data))
       .catch(err => res.send(err));
   });
 
-  // Route 4: Demo - projects by sector
+
   app.get("/solutions/projects/sector-demo", (req, res) => {
-    projectData.getProjectsBySector("agriculture") // partial sector name
+    projectData.getProjectsBySector("agriculture")
       .then(data => res.json(data))
       .catch(err => res.send(err));
   });
 
-  // Start the server
+
   app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
   });

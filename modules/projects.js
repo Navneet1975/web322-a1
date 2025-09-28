@@ -1,12 +1,12 @@
-// modules/projects.js
 
-// Load the JSON data files
+
+
 const projectData = require("../data/projectData");
 const sectorData = require("../data/sectorData");
 
 let projects = [];
 
-// Initialize: fill the projects array
+
 function initialize() {
   return new Promise((resolve, reject) => {
     try {
@@ -25,7 +25,7 @@ function initialize() {
   });
 }
 
-// Return all projects
+
 function getAllProjects() {
   return new Promise((resolve, reject) => {
     if (projects.length > 0) {
@@ -36,7 +36,7 @@ function getAllProjects() {
   });
 }
 
-// Return a project by ID
+
 function getProjectById(projectId) {
   return new Promise((resolve, reject) => {
     const proj = projects.find(p => p.id === projectId);
@@ -48,7 +48,7 @@ function getProjectById(projectId) {
   });
 }
 
-// Return projects by sector (case-insensitive, partial match allowed)
+
 function getProjectsBySector(sector) {
   return new Promise((resolve, reject) => {
     const found = projects.filter(p =>
@@ -62,7 +62,7 @@ function getProjectsBySector(sector) {
   });
 }
 
-// Export the functions as a module
+
 module.exports = {
   initialize,
   getAllProjects,
