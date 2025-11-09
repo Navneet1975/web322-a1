@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Climate Solutions</title>
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+
+  <body class="bg-base-200 text-gray-800 min-h-screen flex flex-col">
+    <!-- Navbar -->
+    <%- include('partials/navbar', { page: '/about' }) %>
+
+    <main class="container mx-auto p-8 flex-grow">
+      <!-- Hero -->
+      <div class="hero bg-green-100 rounded-xl shadow mb-10">
+        <div class="hero-content text-center">
+          <div class="max-w-md">
+            <h1 class="text-5xl font-bold text-green-700">About Me 🌿</h1>
+            <p class="py-6 text-gray-700">
+              Learn more about me — my studies, passions, and what drives me to build creative web solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two Column Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <!-- Left Column: Image -->
+        <div class="flex justify-center">
+          <img
+            src="/images/navneet.jpg"
+            alt="Navneet Singh"
+            class="rounded-2xl shadow-2xl w-80 h-80 object-cover border-4 border-green-600"
+          />
+        </div>
+
+        <!-- Right Column: Personal Info -->
+        <div>
+          <h2 class="text-2xl font-bold mb-4 text-green-700">
+            Hi, I'm Navneet Singh 👋
+          </h2>
+          <p class="text-gray-700 mb-3 leading-relaxed">
+            I’m a student at <strong>Seneca Polytechnic</strong>, studying
+            <em>Computer Programming</em>. I’m passionate about
+            technology, clean design, and developing full-stack applications that solve real-world problems.
+          </p>
+          <p class="text-gray-700 mb-3 leading-relaxed">
+            This semester, I’m taking courses such as
+            <strong>WEB322</strong> (Web Programming using Node.js & Express),
+            <strong>OOP345</strong> (Object-Oriented Programming in C++), and
+            <strong>SYD366</strong> (Software Testing & Debugging).
+          </p>
+          <p class="text-gray-700 leading-relaxed">
+            Outside of academics, I enjoy exploring new web technologies,
+            cooking, and learning about sustainable living and clean energy.
+            My goal is to become a skilled full-stack developer and contribute to
+            innovative, eco-friendly software projects. 🌎
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-green-700 text-white text-center py-4 mt-10">
+      © 2025 Navneet Singh | Climate Solutions Project
+    </footer>
+  </body>
+</html>

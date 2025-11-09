@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Climate Solutions</title>
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+
+  <body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+    <%- include('partials/header') %>
+
+    <main class="flex-grow p-8">
+      <h1 class="text-3xl font-bold mb-8 text-center text-green-700">
+        Our Featured Projects 🌱
+      </h1>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <% projects.slice(0, 6).forEach(project => { %>
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+            <img src="<%= project.feature_img_url %>" alt="<%= project.title %>" class="w-full h-48 object-cover" />
+            <div class="p-5">
+              <h2 class="text-xl font-bold mb-2 text-green-700"><%= project.title %></h2>
+              <p class="text-gray-600 mb-3"><%= project.summary_short %></p>
+              <a href="<%= project.original_source_url %>" target="_blank" class="text-sm text-blue-600 hover:underline">
+                Read More ↗
+              </a>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="/" class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition">
+          ⬅ Back to Home
+        </a>
+      </div>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

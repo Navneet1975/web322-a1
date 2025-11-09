@@ -1,0 +1,17 @@
+<div class="navbar bg-green-700 text-white px-6">
+  <div class="flex-1">
+    <a href="/" class="text-2xl font-bold">🌎 Climate Solutions</a>
+  </div>
+  <div class="flex-none space-x-6">
+    <a class="<%= (page == '/') ? 'active underline' : '' %>" href="/">Home</a>
+    <a class="<%= (page == '/about') ? 'active underline' : '' %>" href="/about">About</a>
+    <div class="dropdown dropdown-end">
+      <label tabindex="0" class="cursor-pointer">Sector ▾</label>
+      <ul tabindex="0" class="dropdown-content menu p-2 shadow bg-base-100 text-black rounded-box w-52">
+        <li><a href="/solutions/projects?sector=1">Land Sinks</a></li>
+        <li><a href="/solutions/projects?sector=2">Industry</a></li>
+        <li><a href="/solutions/projects?sector=3">Transportation</a></li>
+      </ul>
+    </div>
+  </div>
+</div>

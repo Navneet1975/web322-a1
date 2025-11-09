@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Climate Solutions</title>
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+
+  <body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
+    <!-- ✅ Include Header Navbar -->
+    <%- include('partials/header') %>
+
+    <main class="flex-grow flex flex-col items-center justify-center text-center p-10">
+      <h1 class="text-4xl font-bold mb-6 text-green-700">
+        Welcome to the Project Hub 🌎
+      </h1>
+
+      <a
+        href="/projects"
+        class="bg-green-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-green-700 transition duration-200"
+      >
+        View All Projects
+      </a>
+    </main>
+
+    <!-- ✅ Include Footer -->
+    <%- include('partials/footer') %>
+  </body>
+</html>
